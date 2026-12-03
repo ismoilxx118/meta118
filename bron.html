@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bron qilish – AvtoRaqam</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><h1>Bron qilish</h1><p>Ma'lumotlaringizni to'ldiring</p></header>
+<main>
+
+<section class="card">
+  <div id="chosen" class="chosen muted"></div>
+  <form id="form" novalidate>
+    <label>Ism <input name="ism" required placeholder="Ismingiz"></label>
+    <label>Familya <input name="familya" required placeholder="Familyangiz"></label>
+    <label>Telefon raqam <input name="tel" type="tel" required placeholder="+998 90 123 45 67"></label>
+    <label>Xabar <textarea name="xabar" rows="4" placeholder="Qo'shimcha xabar (ixtiyoriy)"></textarea></label>
+    <button class="btn big" id="submitBtn" type="submit">Bron qilish</button>
+    <p id="msg" class="msg"></p>
+  </form>
+</section>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>

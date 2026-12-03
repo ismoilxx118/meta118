@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tayyor raqamlar – AvtoRaqam</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><h1>Tayyor raqamlar</h1><p>Hudud yoki raqam bo'yicha qidiring</p></header>
+<main>
+
+<section class="card">
+  <div class="filters">
+    <select id="fRegion"></select>
+    <input id="fSearch" inputmode="numeric" maxlength="3" placeholder="Raqam bo'yicha qidirish (masalan 777)">
+  </div>
+  <p id="count" class="muted"></p>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="muted" hidden>Hech narsa topilmadi</p>
+</section>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raqam yaratish – AvtoRaqam</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><h1>Raqam yaratish</h1><p>O'zingizga kerakli raqamni yozing</p></header>
+<main>
+
+<section class="card center">
+  <div class="builder">
+    <select id="bRegion"></select>
+    <input id="bLetter" maxlength="1" placeholder="A" aria-label="Harf">
+    <input id="bDigits" maxlength="3" inputmode="numeric" placeholder="777" aria-label="Raqam">
+    <input id="bLetters" maxlength="2" placeholder="AA" aria-label="Harflar">
+  </div>
+  <div id="builderPreview" class="preview-wrap"></div>
+  <button id="builderPick" class="btn big">Shu raqamni bron qilish →</button>
+</section>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>
